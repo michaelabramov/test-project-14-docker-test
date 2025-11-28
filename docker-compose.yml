@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    container_name: my-flask-app
+    volumes:
+      - .:/app
+    ports:
+      - "7788:7788"
